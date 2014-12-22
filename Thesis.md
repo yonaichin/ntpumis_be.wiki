@@ -1,5 +1,5 @@
 #Thesis
-### List ###
+### list ###
 * description:列出論文資料
 * method: POST
 * api: /thesis/list
