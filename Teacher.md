@@ -44,3 +44,37 @@
    }
 ]
 ```
+### create ###
+* description:建立老師資料
+* method: POST
+* api: /teacher/create
+* payload: 
+```json
+{  
+   "name_c":"汪志堅",
+   "name_e":"WANG, CHIH-CHIEN",
+   "office_c":"商學院 612",
+   "office_e":"Business Building 612",
+   "domain_c":"資訊網路行銷、網路行為、電子商務、知識管理",
+   "domain_e":"Online marketing, online behavior, artificial intelligence and knowledge management.",
+   "degree_c":"國立中興大學 企業管理博士",
+   "degree_e":"Ph.D. in Business Administration,National Chunghsing University",
+   "title_c":"教授",
+   "title_e":"professor",
+   "title_priority":1,
+   "is_chair":false,
+   "email":"wangson@mail.ntpu.edu.tw",
+   "tel":"(02)8674-1111",
+   "extension":"66673",
+   "employ_type":1
+}
+```
+
+* response:
+```json
+{  
+   "status":"success",
+   "id":1,
+   "createTime":"2014-12-22T04:03:24.424Z"
+}
+```
