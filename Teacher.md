@@ -4,16 +4,18 @@
 * method: POST
 * api: host/teacher/list
 * payload: 
-```
-#!json
+
+```json
 {
   "locale": "en"
 }
 ```
 
 * response:
+```json
+{  
+   "status":"success",
+   "id":1,
+   "createTime":"2014-12-22T04:03:24.424Z"
+}
 ```
-#!json
-{"status":"success","id":1,"createTime":"2014-12-22T04:03:24.424Z"}
-```
-
