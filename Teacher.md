@@ -2,7 +2,7 @@
 ### List ###
 * description:列出老師資料
 * method: POST
-* api: host/teacher/list
+* api: /teacher/list
 * payload: 
 * option: locale(en|zh-tw)
 
