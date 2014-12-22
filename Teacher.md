@@ -4,6 +4,7 @@
 * method: POST
 * api: host/teacher/list
 * payload: 
+* option: locale(en|zh-tw)
 
 ```json
 {
