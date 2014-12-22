@@ -7,7 +7,7 @@
 * payload: 
 ```json
 {
-  "locale": "en"
+  "locale": "zh-tw"
 }
 ```
 
