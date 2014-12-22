@@ -1,32 +1,19 @@
 #Teacher
-### Sign In ###
+### List ###
+* description:列出老師資料
 * method: POST
-* api: host/members/sign_in
+* api: host/teacher/list
 * payload: 
 ```
 #!json
 {
-  "app": "LS_SERVICE_INS_NET",
-  "member": {
-    "email": "a1@a.com",
-    "password": "11111111"
-  }
+  "locale": "en"
 }
 ```
 
 * response:
 ```
 #!json
-{"token": "XXXXXXX"}
+{"status":"success","id":1,"createTime":"2014-12-22T04:03:24.424Z"}
 ```
 
-### Sign Out ###
-* method: DELETE
-* api: host/members/sign_out
-* payload:
-```
-#!json
-{"token": "XXXXXXX"}
-```
-* response: {}
-* create
