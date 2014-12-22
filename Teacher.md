@@ -1,5 +1,5 @@
 #Teacher
-### List ###
+### list ###
 * description:列出老師資料
 * method: POST
 * api: /teacher/list
