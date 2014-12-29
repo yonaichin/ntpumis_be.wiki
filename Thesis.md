@@ -3,27 +3,34 @@
 * description:列出論文資料
 * method: POST
 * api: /thesis/list
+* option: 
+* payload: 
+```json
+{
+  "type":"thesis" 
+}
+```
 * response:
 ```json
-[  
-   {  
-      "id":1,
-      "name_c":"論文一",
-      "name_e":"thesis1",
-      "year":101,
-      "student_id":1,
-      "teacher_id":2,
-      "conference":"2"
-   },
-   {  
-      "id":2,
-      "name_c":"論文2",
-      "name_e":"thesis2",
-      "year":100,
-      "student_id":2,
-      "teacher_id":3,
-      "conference":null
-   }
+[
+  {
+    "id": 1,
+    "name_c": "論文2222222",
+    "name_e": "thesi23123s1",
+    "year": 101,
+    "student_id": "王大明",
+    "teacher_name": "江義平",
+    "conference": "研討會1"
+  },
+  {
+    "id": 3,
+    "name_c": "論文3",
+    "name_e": "thesis3",
+    "year": 100,
+    "student_id": "陳氏念",
+    "teacher_name": "汪志堅",
+    "conference": "研討會4"
+  }
 ]
 ```
 ### create ###
