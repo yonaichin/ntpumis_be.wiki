@@ -66,11 +66,44 @@
 ```json
 {
   "id": 1,
-  "name_c": "論文一",
-  "name_e": "thesis1",
+  "name_c": "論文2222222",
+  "name_e": "thesi23123s1",
   "year": 101,
-  "student_id": 1,
-  "teacher_id": 2,
-  "conference": "很猛DER研討會"
+  "student_name": "王大明",
+  "teacher_name": "江義平",
+  "conference": "研討會1"
+}
+```
+
+### update ###
+* description:更新論文資料
+* method: POST
+* api: /thesis/update/:thesisId
+* payload: 
+```json
+{
+  "name_c": "論文2222223",
+  "name_e": "thesi23123s1",
+  "year": 101,
+  "student_id": "2",
+  "teacher_id": "1",
+  "conference": "研討會2"
+}
+```
+* response:
+```json
+{
+  "id": 1,
+  "status": "successfully updated"
+}
+```
+### delete ###
+* description:刪除論文資料
+* method: POST
+* api: /thesis/delete/:thesisId
+* response:
+```json
+{
+  "status": "successfully deleted"
 }
 ```
