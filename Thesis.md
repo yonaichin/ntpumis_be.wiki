@@ -3,7 +3,7 @@
 * description:列出論文資料
 * method: POST
 * api: /thesis/list
-* option: 
+* option: type("thesis"|"publication")
 * payload: 
 ```json
 {
