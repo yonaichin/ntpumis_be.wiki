@@ -26,7 +26,8 @@
       "email":"ctfang@gmail.com",
       "tel":"(02)8674-1111",
       "extension":"66873",
-      "employ_type":1
+      "employ_type":1,
+      "image_url":"http:google.com"
    },
    {  
       "id":2,
@@ -40,7 +41,8 @@
       "email":"ipchiang@mail.ntpu.edu.tw",
       "tel":"(02)8674-1111",
       "extension":"66673",
-      "employ_type":1
+      "employ_type":1,
+      "image_url":"http:google.com"
    }
 ]
 ```
@@ -66,7 +68,8 @@
    "email":"wangson@mail.ntpu.edu.tw",
    "tel":"(02)8674-1111",
    "extension":"66673",
-   "employ_type":1
+   "employ_type":1,
+   "image_url":"http:google.com"
 }
 ```
 
