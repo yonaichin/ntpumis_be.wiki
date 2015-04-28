@@ -150,79 +150,70 @@
 * api: /downloads/list
 * response:
 ```json
-[
- "enrollment": [
-    {
-      "id": "e9dacbd5-c79f-4205-ae2c-666e9d6f1fa0",
-      "file_type": "enrollment",
-      "title": "104學年度碩博士班研究所招生簡章",
-      "link": "http://ntpumis-files2015.ddns.net/files/admissions/regulations2_104.pdf",
-      "created_at": "2015-04-16T17:30:13.000+08:00",
-      "updated_at": "2015-04-16T17:30:13.000+08:00",
-      "isShow": true
-    },
-    {
-      "id": "f420d862-510b-44ca-bb0b-27ea4d8c9f38",
-      "file_type": "enrollment",
-      "title": "104學年度碩博士班研究所甄試簡章",
-      "link": "http://ntpumis-files2015.ddns.net/files/admissions/regulations1_104.pdf",
-      "created_at": "2015-04-16T17:29:51.000+08:00",
-      "updated_at": "2015-04-20T20:55:46.000+08:00",
-      "isShow": true
-    }
-  ],
-  "newspaper": [
-    {
-      "id": "b4bc66fb-9736-4e3b-8c60-f53fcb5bfb09",
-      "file_type": "newspaper",
-      "title": "2015 年 3 月",
-      "link": "http://ntpumis-files2015.ddns.net/newspaper/2015_03.pdf",
-      "created_at": "2015-04-18T02:11:19.000+08:00",
-      "updated_at": "2015-04-18T02:11:19.000+08:00",
-      "isShow": true
-    },
-    {
-      "id": "441c4631-3536-417e-880c-99dafb9f0d7a",
-      "file_type": "newspaper",
-      "title": "2015 年 2 月",
-      "link": "http://ntpumis-files2015.ddns.net/newspaper/2015_02.pdf",
-      "created_at": "2015-04-18T02:11:01.000+08:00",
-      "updated_at": "2015-04-18T02:11:01.000+08:00",
-      "isShow": true
-    }
-  ],
-  "examination": [
-    {
-      "id": "e0fe66dd-c3b6-4abe-8a2b-2014633bda4b",
-      "file_type": "examination",
-      "title": "台北大學資訊管理所 104 年試題",
-      "link": "http://ntpumis-files2015.ddns.net/files/examinations/104.zip",
-      "created_at": "2015-04-16T17:05:13.000+08:00",
-      "updated_at": "2015-04-16T17:05:13.000+08:00",
-      "isShow": true
-    }
-  ],
-  "domestic": [
-    {
-      "id": "23123",
-      "file_type": "domestic",
-      "title": "測試連結1",
-      "link": "312",
-      "created_at": "2015-04-07T17:44:44.000+08:00",
-      "updated_at": "2015-04-07T17:44:44.000+08:00",
-      "isShow": true
-    }
-  ],
-  "course": [
-    {
-      "id": "b11e7d9d-c0da-41cc-a2dc-46f6069583af",
-      "file_type": "course",
-      "title": "103 年課程規科目規劃表",
-      "link": "http://ntpumis-files2015.ddns.net/files/course/syllabus_103.pdf",
-      "created_at": "2015-04-20T18:28:55.000+08:00",
-      "updated_at": "2015-04-20T20:48:41.000+08:00",
-      "isShow": true
-    }
-  ]
-]
+{  
+   "enrollment":[  
+      {  
+         "id":"e9dacbd5-c79f-4205-ae2c-666e9d6f1fa0",
+         "file_type":"enrollment",
+         "title":"104學年度碩博士班研究所招生簡章",
+         "link":"http://ntpumis-files2015.ddns.net/files/admissions/regulations2_104.pdf",
+         "created_at":"2015-04-16T17:30:13.000+08:00",
+         "updated_at":"2015-04-16T17:30:13.000+08:00",
+         "isShow":true
+      }
+   ],
+   "newspaper":[  
+      {  
+         "id":"b4bc66fb-9736-4e3b-8c60-f53fcb5bfb09",
+         "file_type":"newspaper",
+         "title":"2015 年 3 月",
+         "link":"http://ntpumis-files2015.ddns.net/newspaper/2015_03.pdf",
+         "created_at":"2015-04-18T02:11:19.000+08:00",
+         "updated_at":"2015-04-18T02:11:19.000+08:00",
+         "isShow":true
+      }
+   ],
+   "examination":[  
+      {  
+         "id":"e0fe66dd-c3b6-4abe-8a2b-2014633bda4b",
+         "file_type":"examination",
+         "title":"台北大學資訊管理所 104 年試題",
+         "link":"http://ntpumis-files2015.ddns.net/files/examinations/104.zip",
+         "created_at":"2015-04-16T17:05:13.000+08:00",
+         "updated_at":"2015-04-16T17:05:13.000+08:00",
+         "isShow":true
+      }
+   ],
+   "domestic":[  
+      {  
+         "id":"23123",
+         "file_type":"domestic",
+         "title":"測試連結1",
+         "link":"312",
+         "created_at":"2015-04-07T17:44:44.000+08:00",
+         "updated_at":"2015-04-07T17:44:44.000+08:00",
+         "isShow":true
+      }
+   ],
+   "course":[  
+      {  
+         "id":"b11e7d9d-c0da-41cc-a2dc-46f6069583af",
+         "file_type":"course",
+         "title":"103 年課程規科目規劃表",
+         "link":"http://ntpumis-files2015.ddns.net/files/course/syllabus_103.pdf",
+         "created_at":"2015-04-20T18:28:55.000+08:00",
+         "updated_at":"2015-04-20T20:48:41.000+08:00",
+         "isShow":true
+      },
+      {  
+         "id":"7d3a3dd0-c07e-464a-b0b0-19c37e8806fb",
+         "file_type":"course",
+         "title":"102 年課程規科目規劃表",
+         "link":"http://ntpumis-files2015.ddns.net/files/course/syllabus_102.pdf",
+         "created_at":"2015-04-20T18:28:39.000+08:00",
+         "updated_at":"2015-04-20T18:28:39.000+08:00",
+         "isShow":true
+      }
+   ]
+}
 ```
