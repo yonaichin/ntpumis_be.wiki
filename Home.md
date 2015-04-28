@@ -109,3 +109,120 @@
   }
 ]
 ```
+
+### Event List ###
+* description:列出活動資料
+* method: POST
+* api: /events/list
+* response:
+```json
+[
+ {
+    "id": "908cb690-63c6-423b-80d1-f73dfcf08f1b",
+    "title": "資訊管理系列演講",
+    "description": "永豐銀行資訊處張瑞庭先生",
+    "event_type": "專題演講",
+    "start_time": "2015/06/09 21:00",
+    "end_time": "2015/06/09 23:00",
+    "start": "2015/06/09 21:00",
+    "end": "2015/06/09 23:00",
+    "created_at": "2015/04/14",
+    "location": "商學大樓3樓3F06院會議室"
+  },
+  {
+    "id": "d1147e64-61a7-49d2-9350-a4968e91a0bd",
+    "title": "提升學生全球視野能力行動報告",
+    "description": "碩一同學全球視野報告",
+    "event_type": "所上活動",
+    "start_time": "2015/04/28 21:00",
+    "end_time": "2015/04/29 01:00",
+    "start": "2015/04/28 21:00",
+    "end": "2015/04/29 01:00",
+    "created_at": "2015/04/13",
+    "location": "商學大樓8樓8F40會議室"
+  }
+]
+```
+
+### Download List ###
+* description:列出下載連結資料
+* method: POST
+* api: /downloads/list
+* response:
+```json
+[
+ "enrollment": [
+    {
+      "id": "e9dacbd5-c79f-4205-ae2c-666e9d6f1fa0",
+      "file_type": "enrollment",
+      "title": "104學年度碩博士班研究所招生簡章",
+      "link": "http://ntpumis-files2015.ddns.net/files/admissions/regulations2_104.pdf",
+      "created_at": "2015-04-16T17:30:13.000+08:00",
+      "updated_at": "2015-04-16T17:30:13.000+08:00",
+      "isShow": true
+    },
+    {
+      "id": "f420d862-510b-44ca-bb0b-27ea4d8c9f38",
+      "file_type": "enrollment",
+      "title": "104學年度碩博士班研究所甄試簡章",
+      "link": "http://ntpumis-files2015.ddns.net/files/admissions/regulations1_104.pdf",
+      "created_at": "2015-04-16T17:29:51.000+08:00",
+      "updated_at": "2015-04-20T20:55:46.000+08:00",
+      "isShow": true
+    }
+  ],
+  "newspaper": [
+    {
+      "id": "b4bc66fb-9736-4e3b-8c60-f53fcb5bfb09",
+      "file_type": "newspaper",
+      "title": "2015 年 3 月",
+      "link": "http://ntpumis-files2015.ddns.net/newspaper/2015_03.pdf",
+      "created_at": "2015-04-18T02:11:19.000+08:00",
+      "updated_at": "2015-04-18T02:11:19.000+08:00",
+      "isShow": true
+    },
+    {
+      "id": "441c4631-3536-417e-880c-99dafb9f0d7a",
+      "file_type": "newspaper",
+      "title": "2015 年 2 月",
+      "link": "http://ntpumis-files2015.ddns.net/newspaper/2015_02.pdf",
+      "created_at": "2015-04-18T02:11:01.000+08:00",
+      "updated_at": "2015-04-18T02:11:01.000+08:00",
+      "isShow": true
+    }
+  ],
+  "examination": [
+    {
+      "id": "e0fe66dd-c3b6-4abe-8a2b-2014633bda4b",
+      "file_type": "examination",
+      "title": "台北大學資訊管理所 104 年試題",
+      "link": "http://ntpumis-files2015.ddns.net/files/examinations/104.zip",
+      "created_at": "2015-04-16T17:05:13.000+08:00",
+      "updated_at": "2015-04-16T17:05:13.000+08:00",
+      "isShow": true
+    }
+  ],
+  "domestic": [
+    {
+      "id": "23123",
+      "file_type": "domestic",
+      "title": "測試連結1",
+      "link": "312",
+      "created_at": "2015-04-07T17:44:44.000+08:00",
+      "updated_at": "2015-04-07T17:44:44.000+08:00",
+      "isShow": true
+    }
+  ],
+  "course": [
+    {
+      "id": "b11e7d9d-c0da-41cc-a2dc-46f6069583af",
+      "file_type": "course",
+      "title": "103 年課程規科目規劃表",
+      "link": "http://ntpumis-files2015.ddns.net/files/course/syllabus_103.pdf",
+      "created_at": "2015-04-20T18:28:55.000+08:00",
+      "updated_at": "2015-04-20T20:48:41.000+08:00",
+      "isShow": true
+    }
+  ]
+]
+```
